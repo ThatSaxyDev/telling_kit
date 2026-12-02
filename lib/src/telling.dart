@@ -109,7 +109,7 @@ class Telling implements TellingCrashSink {
   /// Base URL of the Telling ingestion API.
   ///
   /// Overridable for integration tests; the Flutter original hardcoded it.
-  static String serverUrl = 'https://telling-api.kiishi.space/api/v1';
+  static String serverUrl = 'https://telling-api.kiishi.live/api/v1';
 
   String? _apiKey;
   bool _initialized = false;

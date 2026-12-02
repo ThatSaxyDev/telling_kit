@@ -1,3 +1,10 @@
+## 1.0.2 - 2026-12-02
+
+### Changed
+
+- **Backend Reliability**: Improved service reliability and connection stability.
+  No API changes required.
+
 ## 1.0.1 - 2026-10-17
 
 - Send installed build numbers on project version checks, supporting independent
